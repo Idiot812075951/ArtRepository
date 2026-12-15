@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | 诺手、普攻、大杀四方、致残打击、无情铁手、诺克萨斯断头台、血滴、斧徽 | [德莱厄斯](Characters/DariusClassic/README.md) · 手办、五段动作与流血标记 | [Darius-Actions.blend](Characters/DariusClassic/Darius-Actions.blend) |
 | 无极剑圣、双重打击、阿尔法突袭、冥想、无极剑道、高原血统 | [易大师](Characters/MasterYiClassic/README.md) · 手办、七段动作与技能特效 | [MasterYi-Classic.blend](Characters/MasterYiClassic/MasterYi-Classic.blend) |
-| 重装反击、背防、钩爪、刺网、展盾、格挡、盾击 | [深蓝手办](Characters/SinevaClassic/README.md) · 连续演示、普攻与姿势检查 | [Sineva-Classic.blend](Characters/SinevaClassic/Sineva-Classic.blend) |
+| 重装反击、背防、钩爪、刺网、展盾、格挡、盾击、持盾普攻、腰挂 | [深蓝手办](Characters/SinevaClassic/README.md) · 18 段独立动作与连续演示 | [Sineva-Classic.blend](Characters/SinevaClassic/Sineva-Classic.blend) |
 | 圆形底座、台面、刻度环、徽记、人物站位、SOCKET_Hero | [共用塔基](Environments/SharedPlinth/README.md) · 三位英雄的塔基分件与摄影棚 | [SharedPlinth.blend](Environments/SharedPlinth/SharedPlinth.blend) |
 | 紫色怪物、啃星仔、疾影兽、晶甲兽、吞星大王、击飞、倒地、起身、咆哮 | [吞星魔族](Creatures/StarDevourers/README.md) · 四只怪物与 35 段独立动作 | [StarDevourers.blend](Creatures/StarDevourers/StarDevourers.blend) |
 
